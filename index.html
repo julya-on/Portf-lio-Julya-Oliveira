@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Pessoal</title>
+    <link rel="stylesheet" href=""estilo.css">
+    
+    <style>
+        
+        body {
+          margin: 0%;
+          background-color:rgb(184, 151, 69);
+          font-family: sans-serif;
+          text-align:justify;
+          max-width: 850px; /* Define o espaçamento do parágrafo em relação à página */
+        
+          
+        }
+
+        nav {
+           background-color: whitesmoke;
+           padding: 15px;
+           text-align: left;
+           position: fixed; /* Fixa o menu no topo da página */
+           width: 100%;
+           top: 0;
+           
+                 
+        }
+       
+        nav a {
+            margin: 0 10px;
+            color: blueviolet;
+            font-weight: lighter;
+            text-decoration: none; /* Remove o sublinhado dos links */
+            font-size: 17px;
+            font-weight: bold; /* Somente o menu em negrito */
+            
+
+        } 
+        /* Aparece o sublinhado quando passa o mouse */
+        nav a:hover {
+            text-decoration: underline; 
+            color:blueviolet;
+            color:purple; /* Muda a cor quando passa o mouse */
+        }
+        
+
+        section {
+            
+            height: 100vh;
+            padding-top: 60px;
+           
+            margin-left: 25px;
+            color:bisque; /* Somente os parágrafos recebem a mesma cor*/
+        
+        
+        }
+
+        section.active {
+            display: block;
+            
+        }
+
+        #pagina {
+            background-color: rgb(184, 151, 69);
+            
+
+        }
+
+
+        #sobre {
+            background:rgb(184, 151, 69);
+
+       }
+
+        #formacao {
+            background:rgb(184, 151, 69);
+            ;
+
+       }
+
+       #trabalho {
+            background:rgb(184, 151, 69);
+            
+       }
+
+        #contato {
+            margin-left: 25px;
+
+        }
+         /*Somente os títulos h2 e h3 recebem uma cor diferente*/
+        h2 {
+           color:rgb(107, 18, 190)
+
+        }
+        
+        h3 {
+           color:rgb(107, 18, 190);
+
+        }
+    </style>
+</head> 
+<body>
+  
+    <nav>
+        <a href="#pagina">Página inicial</a>|
+        <a href="#sobre">Sobre mim</a>|
+        <a href="#formacao">Formação educacional</a>|
+        <a href="#trabalho">Trabalhos desenvolvidos</a>|
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <section id="pagina">
+           <h2>Seja bem vindo (a)!</h2>
+            <h3>Aqui você verá:</h3>
+
+           <ul>
+              <li>Sobre mim</li><br>
+              <li>Formação educacional</li><br>
+              <li>Trabalhos desenvolvidos</li><br>
+              <li>Contato</li>
+           </ul>
+    </section>
+
+
+    <section id="sobre">
+           <h2>Sobre mim</h2>
+           
+           <p>Meu nome é Julya Oliveira, tenho 33 anos e decidi me desafiar a estudar Programação. É um mundo completamente novo para mim, uma vez que minha área de atuação é Administração e Prevenção à Fraude. O ano de 2025 tem sido diferente, pois estou dedicando meu tempo aos estudos e à minha saúde.</p>
+
+           <p>Gosto muito da cultura coreana, especialmente doramas e k-pop, e meu grupo favorito é o BTS. Além disso, realizo um trabalho voluntário de educação bíblica e também passeio com cães, o que me proporciona unir duas coisas que amo: natureza e animais. </p>
+    </section>
+
+
+    <section id="formacao">
+           <h2>Formação educacional</h2>
+           
+           <p>Ensino Médio completo, cursando Análise e Desenvolvimento de Sistemas. Além disso, estudo Inglês e faço cursos online sobre Investimento e Marketing Digital.</p>
+    </section>
+           
+    <section id="trabalho">
+           <h2>Trabalhos desenvolvidos</h2>
+        
+             <a href="https://julya-on.github.io/Page-da-Julya-/">Página da Julya</a>
+    </section>
+            
+    <section id="contato">
+           <h2>Contato</h2>
+           <form>
+                        <label for="nome">Nome:</label>
+                        <input type="text" name="nome" id="nome"><br><br>
+                    
+                        <label for="e-mail">E-mail:</label>
+                        <input type="email" name="e-mail" id="e-mail"><br><br>
+                    
+                        <label for="mensagem">Mensagem:</label><br>
+                        <textarea id="mensagem" name="mensagem" rows="8" cols="29"></textarea><br>
+                
+                <button type="button" id="botao">Enviar</button>
+           </form>
+           
+           <p id="resposta"></p>
+    </section>
+
+    <script src="script.js">
+            
+             let botao = document.querySelector("#botao");
+             let mensagem = document.querySelector("#mensagem");
+             let resposta = document.querySelector("#resposta");
+
+               botao.addEventListener("click", () => {
+                // Limpa o campo da mensagem 
+                  resposta.innerHTML="Mensagem enviada!" 
+                  mensagem.value = "";
+
+
+});
+    </script>
+
+</body>
+</html>
